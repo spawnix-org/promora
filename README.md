@@ -15,7 +15,9 @@
 - **Lista de desejos da Steam** importada sozinha, pelo login oficial da Valve (sua senha nunca passa pelo Promora).
 - **Preços da Steam Brasil** conferidos de hora em hora, com **histórico dia a dia** e o **menor preço já visto**.
 - **Preço-alvo**: “me avise quando chegar em R$ 50”.
-- **DLCs** de um jogo com um toque, e busca de qualquer jogo da loja.
+- **Sua coleção**: sincronize a biblioteca da Steam com um clique na loja e veja as DLCs que faltam em cada jogo, quanto custa completar e o **jeito mais barato** (edições, pacotes e bundles).
+- **Coleções** por nome, franquia, publisher ou desenvolvedora, com o que você tem e o que falta na loja, e **Novidades** (DLC nova, lançamento, jogo novo numa coleção).
+- **Lojas e chaves** lado a lado com a Steam (gg.deals), filtros de **perto do menor preço** e exportação da lista em planilha.
 - **Avisos no Telegram** (na conversa ou no grupo dos amigos) e **notificação no celular**, só quando vale a pena.
 - **Grátis**, sem anúncios.
 
