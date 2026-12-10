@@ -1,18 +1,18 @@
-# Preza – Promoções da sua lista de desejos da Steam
+# Promora – Promoções da sua lista de desejos da Steam
 
-**Preza** acompanha os preços dos jogos que você quer e avisa quando entram em promoção, feito pela [Spawnix](https://spawnix.org). Ligue a Steam, a lista de desejos entra sozinha, e o Preza confere os preços de hora em hora.
+**Promora** acompanha os preços dos jogos que você quer e avisa quando entram em promoção, feito pela [Spawnix](https://spawnix.org). Ligue a Steam, a lista de desejos entra sozinha, e o Promora confere os preços de hora em hora.
 
-*Preza is a Steam wishlist price tracker for Brazil: hourly price checks, price history, historical lows, target prices and alerts on Telegram or as push notifications. In Brazilian Portuguese.*
+*Promora is a Steam wishlist price tracker for Brazil: hourly price checks, price history, historical lows, target prices and alerts on Telegram or as push notifications. In Brazilian Portuguese.*
 
 <p align="center">
-  <a href="https://preza.spawnix.org"><b>🏷️ Abrir o Preza</b></a>
+  <a href="https://promora.spawnix.org"><b>🏷️ Abrir o Promora</b></a>
 </p>
 
-![Preza, promoções dos jogos da sua lista de desejos](imagens/preza.webp)
+![Promora, promoções dos jogos da sua lista de desejos](imagens/promora.webp)
 
 ## O que tem
 
-- **Lista de desejos da Steam** importada sozinha, pelo login oficial da Valve (sua senha nunca passa pelo Preza).
+- **Lista de desejos da Steam** importada sozinha, pelo login oficial da Valve (sua senha nunca passa pelo Promora).
 - **Preços da Steam Brasil** conferidos de hora em hora, com **histórico dia a dia** e o **menor preço já visto**.
 - **Preço-alvo**: “me avise quando chegar em R$ 50”.
 - **DLCs** de um jogo com um toque, e busca de qualquer jogo da loja.
@@ -21,7 +21,7 @@
 
 ## Achou um erro ou tem uma ideia?
 
-Abra uma [issue aqui](https://github.com/spawnix-org/preza/issues).
+Abra uma [issue aqui](https://github.com/spawnix-org/promora/issues).
 
 ---
 
